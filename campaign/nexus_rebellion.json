@@ -1,0 +1,208 @@
+{
+  "id": "nexus_rebellion",
+  "version": "0.1.0-dev",
+  "source": "Darabat revival APK bundled server data",
+  "status": "development-content; not yet verified in-game",
+  "board_themes": {
+    "primordial": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "quintessa": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "ruinedcity": [
+      0,
+      1,
+      2
+    ],
+    "unicron": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "battle_arenas": [
+    "chicago",
+    "hongkong",
+    "karnak",
+    "mine",
+    "rust"
+  ],
+  "missions": [
+    {
+      "quest_id": "2.1.1",
+      "title": "Signal in the Ashes",
+      "board": {
+        "theme": "ruinedcity",
+        "todIndex": 1
+      },
+      "arena_pool": [
+        "chicago",
+        "hongkong"
+      ],
+      "encounters": [
+        {
+          "character": "bludgeon_gs_rd20",
+          "label": "Bludgeon's Ambush",
+          "boss": false
+        },
+        {
+          "character": "fte_stars_gs_t3",
+          "label": "Starscream's Betrayal",
+          "boss": false
+        },
+        {
+          "character": "ironhide_cin_rotf",
+          "label": "Ironhide's Challenge",
+          "boss": true
+        }
+      ],
+      "briefing": "An Energon distress pulse is detected beneath a ruined city. Locate its source and break the Decepticon blockade."
+    },
+    {
+      "quest_id": "2.2.1",
+      "title": "Broken Convoy",
+      "board": {
+        "theme": "primordial",
+        "todIndex": 4
+      },
+      "arena_pool": [
+        "mine",
+        "rust"
+      ],
+      "encounters": [
+        {
+          "character": "kickback_gs_kabam",
+          "label": "Resource Scanners",
+          "boss": false
+        },
+        {
+          "character": "mirage_gs_deluxe2016",
+          "label": "Mirage's Ambush",
+          "boss": false
+        },
+        {
+          "character": "bumblebee_gs_kabam",
+          "label": "Bumblebee's Challenge",
+          "boss": true
+        }
+      ],
+      "briefing": "A convoy carrying repair components has gone silent. Secure the route and recover its supplies."
+    },
+    {
+      "quest_id": "2.3.1",
+      "title": "Siege of the Relay",
+      "board": {
+        "theme": "quintessa",
+        "todIndex": 6
+      },
+      "arena_pool": [
+        "karnak",
+        "hongkong",
+        "chicago"
+      ],
+      "encounters": [
+        {
+          "character": "jazz_gs_twm05",
+          "label": "Jazz's Challenge",
+          "boss": false
+        },
+        {
+          "character": "grindor_cin_rotf",
+          "label": "Grindor's Assault",
+          "boss": false
+        },
+        {
+          "character": "bludgeon_gs_rd20",
+          "label": "Bludgeon's Return",
+          "boss": true
+        }
+      ],
+      "briefing": "Break the outer defence of the relay and stop the signal from spreading."
+    },
+    {
+      "quest_id": "2.3.2",
+      "title": "Ghosts in the Network",
+      "board": {
+        "theme": "unicron",
+        "todIndex": 7
+      },
+      "arena_pool": [
+        "rust",
+        "mine",
+        "karnak"
+      ],
+      "encounters": [
+        {
+          "character": "barricade_cin_dotm",
+          "label": "Barricade's Pursuit",
+          "boss": false
+        },
+        {
+          "character": "tantrum_gs_kabam",
+          "label": "Tantrum's Assault",
+          "boss": false
+        },
+        {
+          "character": "motormaster_gs_voyager2015",
+          "label": "Motormaster's Challenge",
+          "boss": false
+        },
+        {
+          "character": "fte_stars_gs_t3",
+          "label": "Starscream's Empowered Assault",
+          "boss": true
+        }
+      ],
+      "briefing": "Trace a false signal through the network and defeat the force guarding its transmitter."
+    },
+    {
+      "quest_id": "2.4.1",
+      "title": "The Nexus Awakens",
+      "board": {
+        "theme": "quintessa",
+        "todIndex": 3
+      },
+      "arena_pool": [
+        "chicago",
+        "karnak",
+        "rust"
+      ],
+      "encounters": [
+        {
+          "character": "motormaster_gs_voyager2015",
+          "label": "Motormaster's Advance",
+          "boss": false
+        },
+        {
+          "character": "motormaster_gs_voyager2015",
+          "label": "Motormaster's Advance",
+          "boss": false
+        },
+        {
+          "character": "motormaster_gs_voyager2015",
+          "label": "Motormaster's Reckoning",
+          "boss": true
+        }
+      ],
+      "briefing": "The final relay is activating beneath the ruins. Stop Motormaster and shut down the transmission."
+    }
+  ]
+}
