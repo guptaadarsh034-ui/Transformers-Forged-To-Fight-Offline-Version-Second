@@ -1,0 +1,33 @@
+name: Nexus Rebellion campaign validation
+on:
+  push:
+    branches: [main]
+    paths: ['campaign/**', 'scripts/validate_campaign.py', '.github/workflows/campaign-build.yml']
+  pull_request:
+    paths: ['campaign/**', 'scripts/validate_campaign.py', '.github/workflows/campaign-build.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-and-package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Validate mission data
+        run: python scripts/validate_campaign.py
+      - name: Package campaign source
+        run: |
+          mkdir -p dist
+          cp campaign/nexus_rebellion.json dist/
+          cp README.md dist/PROJECT-README.md
+          cd dist
+          zip -r ../nexus-rebellion-campaign-${GITHUB_SHA::7}.zip .
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nexus-rebellion-campaign-${{ github.sha }}
+          path: nexus-rebellion-campaign-*.zip
+          if-no-files-found: error
+          retention-days: 30
